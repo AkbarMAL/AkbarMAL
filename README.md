@@ -117,29 +117,6 @@ Here are some areas of my project experience:
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=AkbarMAL&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=AkbarMAL\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AkbarMAL&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AkbarMAL\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
-
----
-
-## 🤝 Connect With Me
-
-I'm always open to learning, collaborating, discussing technology, and exploring new opportunities.
-
-\<p>
-&#x20; \<a href="YOUR_LINKEDIN_URL">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-\</p>
-
-📧 Email: YOUR_EMAIL
-
----
-
 \<p align="center">
 &#x20; \<i>"Understand the problem. Engineer the solution. Leverage AI. Build the future."\</i>
 \</p>
