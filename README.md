@@ -36,25 +36,26 @@ My technical interests and capabilities cover several areas of technology:
 
 ---
 
+
 ## 💻 Tech Stack & Technologies
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,php,python,go](https://skillicons.dev/icons?i=html,css,js,ts,php,python,go)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,php,python,go" />
+</p>
 
 ### Frameworks & Libraries
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs](https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,laravel,nodejs" />
+</p>
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres](https://skillicons.dev/icons?i=mysql,postgres)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
 
 ### System Analysis & Architecture
 
@@ -77,13 +78,16 @@ My technical interests and capabilities cover several areas of technology:
 
 ### Tools & Development Environment
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,figma](https://skillicons.dev/icons?i=git,github,vscode,postman,figma)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+</p>
 
 - SAP (Lagon 750)
 - Microsoft Excel
 - Microsoft PowerPoint
 - Microsoft Lists
 - Power BI
+
 
 ---
 
