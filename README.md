@@ -1,4 +1,4 @@
-# Hi 👋, I'm ARAFKA
+# Hi 👋, I'm Hikmal Alakbar
 
 ### AI-Augmented Software Engineer | Information Systems Student
 
